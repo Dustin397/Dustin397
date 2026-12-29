@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Dustin397 💡
 
-<!--
-**Dustin397/Dustin397** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ctrl+C, Ctrl+V enthusiast. Site reliability engineer.
 
-Here are some ideas to get you started:
+> Open source believer. | Data engineer · Kotlin & Android 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 💬 Ask me about type systems
+- 📍 Based in Shenzhen
+- 🌱 Learning Dutch and Estonian
+- 🎯 Interested in debugging and clean code
+
+### Daily drivers
+
+- JavaScript
+- Ruby
+- C++ & Python
+- Python & pandas
+- C
+- Python & Django
+- OCaml
+
+### On my radar
+
+- debugging
+- clean code
